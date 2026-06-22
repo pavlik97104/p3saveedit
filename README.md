@@ -7,18 +7,20 @@ Planned public site: [p3saveedit.com](https://p3saveedit.com) (Cloudflare Pages)
 
 ## Status
 
-| Area | Status |
-|------|--------|
-| Import & decrypt (Camellia) | Working — 178,848-byte slots (e.g. DATA03–DATA05) |
+
+| Area                                 | Status                                            |
+| ------------------------------------ | ------------------------------------------------- |
+| Import & decrypt (Camellia)          | Working — 178,848-byte slots (e.g. DATA03–DATA05) |
 | Import & decrypt (P3Hash + Camellia) | Working — 178,864-byte slots (DATA01/02) via WASM |
-| Dashboard (hero, class, playtime) | Working |
-| Full save editing | In progress |
-| Regions beyond EU (`UCES01421`) | Not yet |
+| Dashboard (hero, class, playtime)    | Working                                           |
+| Full save editing                    | In progress                                       |
+| Regions beyond EU (`UCES01421`)      | Not yet                                           |
+
 
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/p3saveedit.git
+git clone https://github.com/pavlik97104/p3saveedit.git
 cd p3saveedit
 npm install
 npm run dev
@@ -34,11 +36,13 @@ npm run build:p3hash-wasm   # requires Emscripten (see docs/p3hash-workflow.md)
 
 ## Save files
 
-| File | Role |
-|------|------|
-| `PARAM.SFO` | Load-screen preview (read-only in app) |
-| `SECURE.BIN` | Gameplay savedata |
-| `ICON0.PNG` | XBM icon (pass-through on export) |
+
+| File         | Role                                   |
+| ------------ | -------------------------------------- |
+| `PARAM.SFO`  | Load-screen preview (read-only in app) |
+| `SECURE.BIN` | Gameplay savedata                      |
+| `ICON0.PNG`  | XBM icon (pass-through on export)      |
+
 
 ## Development
 
@@ -54,7 +58,7 @@ See [docs/offsets.md](docs/offsets.md) for verified field layout and [docs/ROADM
 
 ## Deploy
 
-- **GitHub** — source of truth; CI runs tests on push/PR ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)).
+- **GitHub** — source of truth; CI runs tests on push/PR (`[.github/workflows/ci.yml](.github/workflows/ci.yml)`).
 - **Cloudflare Pages** — static hosting for the built site. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## After editing (PSP / PPSSPP)
@@ -82,3 +86,4 @@ docs/          Offsets, deployment, crypto notes
 - **Madwig p3save** (`p3s.exe`) — save structure research  
 - **Owocek libP3Hash** — P3Hash cipher for 178,864-byte saves  
 - **Apollo Save Tool** — Camellia key and community save tooling
+

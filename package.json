@@ -9,12 +9,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/p3saveedit.git"
+    "url": "https://github.com/pavlik97104/p3saveedit.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/p3saveedit/issues"
+    "url": "https://github.com/pavlik97104/p3saveedit/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/p3saveedit#readme",
+  "homepage": "https://github.com/pavlik97104/p3saveedit#readme",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
