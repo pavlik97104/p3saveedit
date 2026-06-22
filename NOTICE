@@ -1,0 +1,26 @@
+p3saveedit — Third-party notices
+================================
+
+This project includes or depends on work by others. See also docs/offsets.md and
+docs/p3hash-workflow.md.
+
+libP3Hash (P3Hash cipher)
+-------------------------
+Copyright (c) 2019 Owocek (owodzeg)
+Source: https://github.com/owodzeg/libP3Hash
+Vendored under p3hashlib/ and compiled to public/p3hash.wasm for the browser.
+
+Madwig p3save / p3s.exe
+-----------------------
+Save layout research and reference tooling (p3s.exe, p3h.exe).
+Field offsets and workflows informed by the p3save community tools.
+
+Apollo Save Tool / p3save encryption key
+----------------------------------------
+Patapon 3 SECURE.BIN uses Camellia-256 ECB with the widely documented ASCII key
+used by Apollo Save Tool and related editors (see src/core/constants.ts).
+
+encryption-for-node
+-------------------
+Camellia implementation used in the browser bundle.
+https://www.npmjs.com/package/encryption-for-node

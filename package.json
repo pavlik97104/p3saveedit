@@ -1,0 +1,51 @@
+{
+  "name": "p3saveedit",
+  "version": "0.1.0",
+  "description": "Client-side Patapon 3 (PSP) EU save editor — UCES01421",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/p3saveedit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/p3saveedit/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/p3saveedit#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "node scripts/verify-camellia-lib.mjs && node --import ./scripts/node-ts-register.mjs --experimental-strip-types scripts/verify-crypto-pipeline.mjs && node scripts/verify-local-samples.mjs",
+    "generate:p3hash": "node scripts/generate-p3hash.mjs",
+    "build:p3hash-wasm": "node scripts/build-p3hash-wasm.mjs",
+    "verify:p3hash": "node scripts/compare-p3hash-ref.mjs"
+  },
+  "dependencies": {
+    "encryption-for-node": "^1.1.10",
+    "lucide-react": "^1.21.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.1",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "tailwindcss": "^4.3.1",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2",
+    "vite": "^8.0.12"
+  }
+}
